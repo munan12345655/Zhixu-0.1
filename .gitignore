@@ -1,0 +1,40 @@
+# Local builds and release downloads
+/build/
+/dist/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.nupkg
+
+# Test output and dependencies
+/tests/screenshots/
+/test-results/
+/playwright-report/
+node_modules/
+
+# Original course documents and personal study backups
+*.doc
+*.docx
+*.pdf
+zhixu-study-backup-*.json
+*backup*.json
+*备份*.json
+/private-data/
+/iot-review-data.js
+/network-review-data.js
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.lnk
+*.user
+*.suo
+.vs/
+.DS_Store
+Thumbs.db

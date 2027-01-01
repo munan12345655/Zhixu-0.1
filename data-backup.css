@@ -1,0 +1,15 @@
+.topbar > .breadcrumb { margin-right: auto; }
+.data-backup-actions { display: flex; align-items: center; flex: 0 0 auto; gap: 4px; padding-left: 10px; border-left: 1px solid #e2e9e2; }
+.data-backup-button { width: 34px; height: 34px; flex: 0 0 34px; color: #668172; }
+.data-backup-button:disabled { cursor: wait; }
+.backup-toast { left: 50%; z-index: 140; white-space: pre-line; overflow-wrap: anywhere; }
+
+@media (max-width: 680px) {
+  .topbar { gap: 10px; }
+  .topbar > .today { display: none; }
+  .data-backup-actions { gap: 2px; padding-left: 6px; }
+  .data-backup-button { width: 32px; flex-basis: 32px; }
+  body[data-page="practice"] .topbar { gap: 8px; }
+  body[data-page="practice"] .topbar > .nav-saved { width: 34px; height: 34px; padding: 0; justify-content: center; gap: 0; }
+  body[data-page="practice"] .topbar > .nav-saved > span { display: none; }
+}
