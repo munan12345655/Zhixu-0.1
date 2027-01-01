@@ -280,7 +280,7 @@ async function navigationBoundaries(session) {
         link.textContent = "desktop navigation test";
         document.body.append(link);
       }, destination);
-      await page.locator("#desktop-test-external-navigation").click();
+      await page.locator("#desktop-test-external-navigation").click({ noWaitAfter: true });
       await delay(500);
       assert.equal(page.url(), before, `The native host must reject navigation to ${destination}`);
       assert.equal(await page.evaluate(() => window.__desktopNavigationBoundary), documentMarker, "Blocked navigation must retain the existing document");
